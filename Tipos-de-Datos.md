@@ -1,15 +1,4 @@
-# Variables
-Las variables son contenedores en los que puedes almacenar valores.
-**Javascript:**
-- Es case sensitivity. 
-- Es débilmente tipado (weakly typed).
-```javascript
-var nombreVariable;
-let nombreVariableBloque;
-const NOMBRE_CONSTANTE_O_MAGIC_NUMBER;
-```
-
-## Texto (Strings)
+# Texto (Strings)
 Los strings son cadenas de texto. se declaran con comillas simples, dobles o invertidas (TemplateString).
 [Ver métodos](https://www.w3schools.com/jsref/jsref_obj_string.asp)
 
@@ -26,7 +15,7 @@ var nConcat= `${nombre.toUpperCase()} ${apellido}`;
 
 Algunos métodos muy usados con strings:
 
-## Números (Numbers)
+# Números (Numbers)
 Se declara similar a los strings, pero sin comillas.
 [Ver métodos](https://www.w3schools.com/jsref/jsref_obj_number.asp)
 
@@ -49,7 +38,7 @@ var totalStr = priceFixed.toFixed(3); // Convertir a string y cantidad de decima
 var totalNum = parseFloat(totalStr); // Convertir a número float.
 ```
 
-## Fechas (date obj)
+# Fechas (date obj)
 Es un objeto (Date) de JavaScript que se usa para almacenar fechas, se pueden realizar operaciones de suma y resta. Pero su resultado se obtiene en milisegundos. 
 [Ver métodos](https://www.w3schools.com/jsref/jsref_obj_date.asp)
 - Los meses inician en 0.
@@ -65,4 +54,16 @@ function diasEntreFechas(fecha1, fecha2) {
 const HOY = new Date();
 // en javascript los meses inician en cero
 const NACIMIENTO = new Date(1996, 8, 4);
+```
+
+# Booleano (boolean)
+No es igual el objeto al primitivo, Si se omite el valor o es 0, -0, null, false, NaN, undefined, o la cadena vacía (""), el objeto tiene un valor inicial de false
+```javascript
+x = new Boolean(false);
+if (x) // es verdadero
+```
+
+```javascript
+x = false;
+if (x) // es falso
 ```
