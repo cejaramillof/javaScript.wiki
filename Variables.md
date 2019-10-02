@@ -9,21 +9,24 @@ let nombreVariableBloque;
 const NOMBRE_CONSTANTE_O_MAGIC_NUMBER;
 ```
 
-## Strings
+## Texto (Strings)
 Los strings son cadenas de texto. se declaran con comillas simples, dobles o invertidas (TemplateString).
-[ver métodos](https://www.w3schools.com/jsref/jsref_obj_string.asp)
+[Ver métodos](https://www.w3schools.com/jsref/jsref_obj_string.asp)
 
 ```javascript
 var nombre = 'Carlos', apellido = 'Jaramillo'.toLowerCase();
+var a, b;
 
-var nombreConcatenado = `${nombre.toUpperCase()} ${apellido}`; // TemplateString o TemplateLiterals.
-var nombreConcatenado3 = nombre.toUpperCase() + " " + apellido;
+var nConcated = nombre.toUpperCase() + " " + apellido;
+
+// TemplateString o TemplateLiterals.
+var nConcat= `${nombre.toUpperCase()} ${apellido}`; 
 ```
 
 
 Algunos métodos muy usados con strings:
 
-## Numbers
+## Números (Numbers)
 Se declara similar a los strings, pero sin comillas.
 [Ver métodos](https://www.w3schools.com/jsref/jsref_obj_number.asp)
 
@@ -44,4 +47,22 @@ var priceFixed = Math.round(precio * 100 * 3) / 100; // es un poco más exacta.
 
 var totalStr = priceFixed.toFixed(3); // Convertir a string y cantidad de decimales.
 var totalNum = parseFloat(totalStr); // Convertir a número float.
+```
+
+## Fechas (date obj)
+Es un objeto (Date) de JavaScript que se usa para almacenar fechas, se pueden realizar operaciones de suma y resta. Pero su resultado se obtiene en milisegundos. 
+[Ver métodos](https://www.w3schools.com/jsref/jsref_obj_date.asp)
+- Los meses inician en 0.
+```javascript
+function diasEntreFechas(fecha1, fecha2) {
+    // 1000 milisegundos, 60 segundos, 60 minutos, 24 horas
+    const UN_DIA = 1000 * 60 * 60 * 24;
+    const DIFERENCIA = Math.abs(fecha1 - fecha2);
+
+    return Math.floor(DIFERENCIA / UN_DIA);
+}
+
+const HOY = new Date();
+// en javascript los meses inician en cero
+const NACIMIENTO = new Date(1996, 8, 4);
 ```
