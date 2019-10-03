@@ -20,7 +20,7 @@ String.prototype.capitalize = function() {
 }
 ```
 ### Funciones Flecha (Arrow Function) 
-Se le quita la palabra function, y se agrega =>, y si solo recibe un parametro, podemos obviar los parentesis.
+Se le quita la palabra function, y se agrega =>, y si solo recibe un parámetro, podemos obviar los paréntesis. Una característica especial de estas funciones es que no generan un nuevo contexto (this) entonces toman el de su padre.
 ```javascript
 const ES_MAYOR_EDAD = persona => { 
     return persona.edad >= MAYORIA_EDAD
