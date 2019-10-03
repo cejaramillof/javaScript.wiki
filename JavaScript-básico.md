@@ -1,1 +1,0 @@
-Introducción básica al lenguaje JavaScript, herramientas básicas, arrays, promesas, asincronismo.
