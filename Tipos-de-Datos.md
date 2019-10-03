@@ -1,4 +1,15 @@
+## Primitivos
+Javascript tiene seis tipos primitivos: 
+- Nulo (null) es un objeto, pero no es una instancia de Object
+- Sin definir (undefined)
+- Lógicos (boolean)
+- Numérico (number)
+- Cadena (string)
+- Símbolo (symbol)
+
+Todos los demás tipos son objetos (Object): Array, Date, Promise, etc.
 ## Texto (Strings)
+
 Los strings son cadenas de texto. se declaran con comillas simples, dobles o invertidas (TemplateString).
 [Ver métodos](https://www.w3schools.com/jsref/jsref_obj_string.asp)
 
@@ -11,9 +22,6 @@ var nConcated = nombre.toUpperCase() + " " + apellido;
 // TemplateString o TemplateLiterals.
 var nConcat= `${nombre.toUpperCase()} ${apellido}`; 
 ```
-
-
-Algunos métodos muy usados con strings:
 
 ## Números (Numbers)
 Se declara similar a los strings, pero sin comillas.
