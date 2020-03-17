@@ -262,6 +262,27 @@ const data = {
 
 # ES9 - 2018
 
-### 
+### Spread Operator
+```javascript
+const obj = {
+  name: 'Oscar',
+  age: 32,
+  country: 'MX'
+};
+
+let { name, ...addInfo } = obj;
+console.log(`name: ${name}`);
+console.log(`additional information: `, addInfo);
+
+let { country, ...nameAndAge } = obj;
+console.log(`name and age: `, nameAndAge);
+```
+
+### Propagation Properties
+```javascript
+
+```
+
+### Promise Finally
 ```javascript
 ```
