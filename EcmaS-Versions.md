@@ -1,3 +1,4 @@
+# ES6 - ES2015
 ### Default params
 ```javascript
 function newFunction(name, age, country) {
@@ -176,4 +177,26 @@ console.log(generatorHello.next().value); // world
 console.log(generatorHello.next().value); // undefined
 
 // like fibonacci
+```
+
+# ES7 - 2016
+
+### Includes on array
+```javascript
+let numbers = [1,2,5,6,7,3];
+if(numbers.includes(7)){
+    console.log("Si se encuentra el valor 7")
+}
+else{
+    console.log("No se encuentra");
+}
+```
+
+### Exponential
+```javascript
+let base = 4;
+let exponente = 3;
+let resultado = base ** exponente;
+
+console.log(resultado);
 ```
