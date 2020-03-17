@@ -73,7 +73,107 @@ console.log(globalLet); // not exist
 console.log(globalVar);
 ```
 
-###
+### Parameters in Objects
 ``` javascript
+let name = 'Oscar';
+let age = 32;
 
+const obj = {
+  name: name,
+  age: age
+};
+console.log('Before ES6 -> ', obj);
+
+// es6
+const objES6 = { name, age };
+console.log(`After ES6 -> `, objES6);
+```
+
+### Arrow Functions
+``` javascript
+const names = [
+  { name: 'Carlos, age: 23 },
+  { name: 'Yesica', age: 27 } 
+];
+
+let listOfNames = names.map(function(item) {
+  console.log('Before ES6 -> ', item.name);
+});
+
+// es6
+let listOfNamesES6 = names.map(item => console.log(`After ES6 -> ${item.name}`));
+
+const listOfNamesES6 = (name, age, country) => {
+   ...
+}
+
+const listOfNamesES6 = name => {
+   ...
+}
+```
+
+
+### Promises
+``` javascript
+const helloPromise = foo => {
+  return new Promise((resolve, reject) => {
+    if (foo) {
+      resolve('Hey!');
+    } else {
+      reject('Upss!');
+    }
+  });
+};
+
+const foo = false;
+helloPromise(foo)
+  .then(response => console.log('response -> ', response))
+  .then(() => console.log('message -> Hello World!'))
+  .catch(error => console.log('error -> ', error));
+```
+
+### Class
+``` javascript
+class Calculator {
+  constructor() {
+    this.valueA = 0;
+    this.valueB = 0;
+  }
+  sum(valueA, valueB) {
+    this.valueA = valueA;
+    this.valueB = valueB;
+    return this.valueA + this.valueB;
+  }
+}
+
+const calc = new Calculator();
+console.log(calc.sum(2, 2));
+```
+
+
+
+### Modules (import and export)
+``` javascript
+import { x } from './xd';
+export x;
+```
+
+
+### Generators
+``` javascript
+function* helloWorld() {
+if (true) {
+  yield 'hello, ';
+}
+if (true) {
+  yield 'world';
+}
+}
+
+const generatorHello = helloWorld();
+console.log(generatorHello.next().value); // hello, 
+console.log(generatorHello.next().value); // world
+console.log(generatorHello.next().value); // undefined
+
+// like fibonacci
 ```
