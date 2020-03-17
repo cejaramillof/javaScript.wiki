@@ -200,3 +200,68 @@ let resultado = base ** exponente;
 
 console.log(resultado);
 ```
+
+# ES8 - 2017
+
+### ASYNC and AWAIT
+```javascript
+const myPromise = () => {
+    return newPromise((resolve, reject) => {
+        (true) ? setTimeout(() => resolve('Ok!'), 1000)
+        : reject(new Error('Opsss!'))
+    })
+}
+// es6
+myPromise()
+    .then(res => console.log(res))
+    .catch(err => console.error(err))
+
+// es7
+const foo = async () => {
+    try {
+        const res = await myPromise()
+        console.log(res)
+    } catch (err) {
+        console.log(err)
+    }
+}
+foo()
+```
+
+### Object .entries and .values
+```javascript
+const data = {
+    frontend: "Carlos",
+    backend: "Daniela",
+    design: "Gabriela"
+}
+
+const entries = Object.entries(data);
+console.log(entries);
+console.log(entries.length);
+
+const values = Object.values(data);
+console.log(values);
+console.log(values.length);
+```
+### Padding
+```javascript
+const hello = 'hello'
+console.log(hello.padStart(7,'hi'))
+console.log(hello.padEnd(12,'----'))
+console.log('food'.padEnd(12, '----'))
+```
+
+### Trailing commas
+```javascript
+const data = {
+    frontend: "Carlos",
+    backend: "Daniela", // this is trailing comma
+}
+```
+
+# ES9 - 2018
+
+### 
+```javascript
+```
