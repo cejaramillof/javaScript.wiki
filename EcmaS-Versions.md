@@ -323,3 +323,56 @@ const day = match[3];
 console.log('Date -> ', year, month, day);
 ```
 
+
+# ES10 - 2019 
+
+### 
+```javascript
+
+let list = [1, 2, 3, [1, 2, 3, [1, 2, 3,]]]
+console.log(list.flat()); // [1, 2, 3, 1, 2, 3, [1, 2, 3]]
+console.log(list.flat(2)); // [1, 2, 3, 1, 2, 3, 1, 2, 3]
+console.log(list.flat().flat()); // [1, 2, 3, 1, 2, 3, 1, 2, 3]
+console.log(list.flat(Infinity)); // [1, 2, 3, 1, 2, 3, 1, 2, 3]
+```
+
+### Flat Map
+```javascript
+var arr1 = [1, 2, 3, 4];
+arr1.map(x => [x, x * 2]); // return array with arrays
+arr1.flatMap(x => [x, x * 2]); // Flat array
+```
+
+### Trim Start and End
+```javascript
+let string = '      HELLO';
+console.log(string.trimStart());
+// TRIM END
+let string2 = 'HELLO      ';
+console.log(string2.trimEnd());
+```
+
+### Optional catch binding (Catch without error)
+```javascript
+// es7
+try { }
+catch (error) { console.log(error) }
+// es10
+// no need send error to use in catch
+try { }
+catch { console.log(error) }
+```
+
+### Entries to Objects
+```javascript
+let entries = [['nombre', 'jesus'], ['edad', 22]]
+obj = Object.fromEntries(entries)
+console.log(entries)
+console.log(obj)
+```
+
+### Description in Symbol
+```javascript
+let s = Symbol('Esta es la descripcion del simbolo')
+console.log(s.description);
+```
