@@ -262,7 +262,7 @@ const data = {
 
 # ES9 - 2018
 
-### Spread Operator
+### Spread Operator - Destructuring
 ```javascript
 const obj = {
   name: 'Oscar',
@@ -270,9 +270,9 @@ const obj = {
   country: 'MX'
 };
 
-let { name, ...addInfo } = obj;
+let { name, ...extraInfo } = obj;
 console.log(`name: ${name}`);
-console.log(`additional information: `, addInfo);
+console.log(`additional information: `, extraInfo);
 
 let { country, ...nameAndAge } = obj;
 console.log(`name and age: `, nameAndAge);
@@ -280,9 +280,46 @@ console.log(`name and age: `, nameAndAge);
 
 ### Propagation Properties
 ```javascript
+const person = {
+  name: 'Oscar',
+  age: 32
+};
 
+const personInformation = {
+  ...person,
+  country: 'MX'
+};
+console.log(`personInformation: `, personInformation);
 ```
 
 ### Promise Finally
 ```javascript
+const helloWorld = () => {
+  returnnew Promise((resolve, reject) => {
+    true
+      ? setTimeout(() => {
+          resolve('Hello World!');
+        }, 3000)
+      : reject(newError('Test Error'));
+  });
+};
+
+helloWorld()
+  .then(result => console.log('result -> ', result))
+  .catch(err => console.log('err -> ', err))
+  .finally(() => console.log('finalizó'));
+
 ```
+
+
+### regEx (improve)
+```javascript
+// group
+const regexData = /([0-9]{4})-([0-9]{2})-([0-9]{2})/;
+const match = regexData.exec('2018-04-28');
+const year = match[1];
+const month = match[2];
+const day = match[3];
+console.log('Date -> ', year, month, day);
+```
+
