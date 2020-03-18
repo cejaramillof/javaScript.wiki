@@ -376,3 +376,9 @@ console.log(obj)
 let s = Symbol('Esta es la descripcion del simbolo')
 console.log(s.description);
 ```
+
+## ES NEXT
+Writed by TC39
+
+Stages
+Idea (sage 0) -> Proposal (1) -> Draft (2) -> Candidate (3) -> Ready (4) 
