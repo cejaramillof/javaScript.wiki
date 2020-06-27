@@ -1,6 +1,8 @@
 Welcome to the javaScript wiki!
-Javascript:
+
+## Javascript:
 `Asyncrono` y `no bloqueante` con un `bucle de eventos` implementado con un único `hilo` (concurrencia) para sus interfaces de I/O. (Input/Output)
+
 
 - Interpreted language (in runtime will read line per line)
 - - browser will make Just in Time Compile (JIT) Compilation stage
